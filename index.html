@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#06111d">
-  <meta name="description" content="An offline SkySea research prototype for exploring prediction confidence, abstention, and group-level errors.">
+  <meta name="description" content="A SkySea research prototype for exploring prediction confidence, abstention, and group-level errors, with all prediction analysis in your browser.">
   <title>Decision Lab · SkySea</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
@@ -19,8 +19,8 @@
   </header>
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="page-title">
-      <div><p class="eyebrow"><span class="small-dot" aria-hidden="true"></span> BUILD · TEST · UNDERSTAND</p><h1 id="page-title">Know when to answer.</h1><p class="intro">Explore how an AI system’s confidence changes the balance between answering more questions and making fewer mistakes.</p></div>
-      <aside class="local-note"><span class="local-icon" aria-hidden="true">↗</span><strong>A small tool for better questions.</strong><p>Runs entirely in your browser. No network requests, accounts, or stored data.</p></aside>
+      <div><p class="eyebrow"><span class="small-dot" aria-hidden="true"></span> SkySea</p><h1 id="page-title">Know when to answer.</h1><p class="intro">Explore how an AI system’s confidence changes the balance between answering more questions and making fewer mistakes.</p></div>
+      <aside class="local-note"><span class="local-icon" aria-hidden="true">↗</span><strong>A small tool for better questions.</strong><p>Analysis runs in your browser. Pasted predictions stay in this tab; no account or data storage.</p></aside>
     </section>
 
     <div class="notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Start with an illustrative example.</strong> The built-in scores and labels are synthetic; no model was trained. Paste your own development-set predictions to explore a real experiment.</p></div>
@@ -51,8 +51,8 @@
       <section class="panel data-panel" aria-labelledby="data-title"><p class="eyebrow">05 / BRING AN EXPERIMENT</p><h2 id="data-title">Analyze your predictions</h2><p class="muted">Paste simple, unquoted CSV. <code>probability</code> means P(label = 1), not confidence in whichever class was chosen.</p><label for="csvInput" class="input-label">Prediction CSV</label><textarea id="csvInput" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="csv-help dataStatus" rows="9"></textarea><p id="csv-help" class="small muted">Header: <code>label,probability,group</code>. Labels: 0 or 1. Probabilities: 0–1. Use nonempty group names without commas or quotes. Maximum 25,000 rows.</p><div class="button-row"><button id="analyzeButton" class="button primary" type="button">Analyze CSV <span aria-hidden="true">→</span></button><button id="exampleButton" class="button secondary" type="button">Reset example</button></div><p id="dataStatus" class="status" role="status" aria-live="polite"></p></section>
       <section class="panel notes-panel" aria-labelledby="notes-title"><p class="eyebrow">06 / KEEP THE EVIDENCE</p><h2 id="notes-title">Take the result with you</h2><p class="muted">Download a snapshot of the metrics, selected policy, and group analysis. JSON also contains the complete curve and calibration-bin summaries.</p><div class="button-row export-row"><button id="downloadText" class="button secondary" type="button">Download report .txt</button><button id="downloadJson" class="button secondary" type="button">Download data .json</button></div><details open><summary>How to read this experiment</summary><ul><li><strong>Coverage</strong> is the fraction of all predictions accepted.</li><li><strong>Error among accepted</strong> is wrong answers divided by accepted answers; it is N/A when none are accepted.</li><li><strong>Calibration</strong> asks whether confidence matches correctness frequency. ECE depends on the bins and sample size.</li><li><strong>Neither calibration nor abstention certifies safety.</strong> These are descriptive results for the supplied rows.</li></ul></details><div class="next-step"><span class="step-number" aria-hidden="true">01</span><div><strong>Your next research question</strong><p>Will the threshold you selected still work after the data distribution changes?</p></div></div></section>
     </div>
-    <footer class="footer"><p><strong>SkySea</strong> <span aria-hidden="true">/</span> Evidence before claims.</p><p>Local product prototype · Binary classification · Development analysis</p></footer>
-    <noscript><p class="notice">JavaScript is required to calculate these metrics. This app runs locally and makes no network requests.</p></noscript>
+    <footer class="footer"><p><strong>SkySea</strong> <span aria-hidden="true">/</span> Evidence before claims.</p><p>Browser product prototype · Binary classification · Development analysis</p></footer>
+    <noscript><p class="notice">JavaScript is required to calculate these metrics. Prediction analysis runs in your browser without uploading your CSV.</p></noscript>
   </main>
 </body>
 </html>

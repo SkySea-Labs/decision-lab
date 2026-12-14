@@ -1,6 +1,8 @@
 # SkySea Decision Lab
 
-**An offline product prototype for exploring when a binary classifier should answer or abstain.**
+**A product prototype for exploring when a binary classifier should answer or abstain.**
+
+[Open the live demo](https://skysea-labs.github.io/decision-lab/) · [View the source on GitHub](https://github.com/SkySea-Labs/decision-lab)
 
 Paste prediction probabilities, move a confidence threshold, and inspect the trade-off between coverage and errors. Compare group slices and download an experiment snapshot.
 
@@ -10,9 +12,9 @@ This is a working learning and product-discovery prototype. It has no claimed us
 
 ## Open it
 
-Keep `index.html`, `styles.css`, `app.js`, and `ui.js` in the same folder. Double-click `index.html` in a current browser. There is no installation, build step, API key, server, or network dependency.
+Use the live demo above, or run the app offline. For offline use, keep `index.html`, `styles.css`, `app.js`, and `ui.js` in the same folder and double-click `index.html` in a current browser. The local version needs no installation, build step, API key, server, or network connection.
 
-The app makes no network requests, uses no analytics, and does not save data in cookies, local storage, or a backend. Pasted data lives in the current page; reload clears it. Downloads occur only when you select a download button.
+The hosted demo downloads its static page, styles, and scripts from GitHub Pages. Prediction analysis runs entirely in your browser: the app does not upload pasted CSV data, use analytics, or save predictions in cookies, local storage, or a backend. Pasted data lives in the current page; reload clears it. Report downloads occur only when you select a download button.
 
 1. Explore the synthetic example.
 2. Move the threshold and observe coverage, accepted errors, and abstentions.
@@ -114,4 +116,4 @@ Use this sequence as a small research artifact and a product test: ask a peer to
 
 ## Project status
 
-Local prototype. No hosted service or external integration has been configured. Add a license after choosing the terms under which you want to share the code.
+Static product prototype published on GitHub Pages, with offline use also supported. There is no backend or external model integration. Add a license after choosing the terms under which you want to share the code.
